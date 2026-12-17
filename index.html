@@ -7,749 +7,1012 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-        content="Venkatesh Gollapelly - Software Engineer, Python Full Stack Developer and Data Analytics portfolio.">
+        content="Venkatesh Gollapelly - Computer Science Graduate, Python Developer, Software Engineer and Data Analytics Enthusiast.">
 
-    <title>Venkatesh Gollapelly | Portfolio</title>
+    <meta name="theme-color" content="#0b101c">
+
+    <title>Venkatesh Gollapelly | Software Engineer</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- NAVIGATION -->
+    <!-- ================= NAVIGATION ================= -->
 
-    <header>
-        <nav class="container">
+    <header class="header">
+        <nav class="navbar container">
 
-            <a href="#home" class="logo">VG.</a>
+            <a href="#home" class="logo">VG<span>.</span></a>
 
-            <button class="menu-btn" id="menuBtn"
-                aria-label="Toggle navigation"
-                aria-expanded="false"
-                aria-controls="navLinks">
+            <input type="checkbox" id="menu-toggle">
+
+            <label for="menu-toggle" class="menu-icon"
+                aria-label="Toggle navigation">
                 ☰
-            </button>
+            </label>
 
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#certifications">Certifications</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+                <a href="#contact" class="nav-contact">Contact</a>
+            </div>
 
         </nav>
     </header>
 
-    <main class="container">
 
-        <!-- HERO SECTION -->
+    <main>
 
-        <section class="hero" id="home">
+        <!-- ================= HERO SECTION ================= -->
 
-            <div class="hero-content">
+        <section class="hero section" id="home">
 
-                <div class="profile-image">
-                    <img src="my_profile.jpeg" alt="Venkatesh Gollapelly">
-                </div> 
+            <div class="container">
 
-                <span class="status">
-                    ● Available for opportunities
-                </span>
+                <div class="hero-grid">
 
-                <p>Hello, I'm</p>
+                    <div class="hero-content">
 
-                <h1>
-                    Venkatesh<br>
-                    <span class="gradient-text">
-                        Gollapelly.
-                    </span>
-                </h1>
+                        <div class="profile-image">
+                            <img src="my_profile.jpeg"
+                                alt="Venkatesh Gollapelly">
+                        </div>
 
-                <h2>
-                    Software Engineer |
-                    Python Full Stack Developer |
-                    Data Analyst
-                </h2>
+                        <div class="status">
+                            <span class="status-dot"></span>
+                            Available for opportunities
+                        </div>
 
-                <p>
-                    Computer Science and Engineering graduate
-                    passionate about building web applications,
-                    analyzing data, Software Testing, solving real-world problems
-                    and exploring emerging technologies.
+                        <p class="hero-intro">Hello, I'm</p>
+
+                        <h1>
+                            Venkatesh<br>
+                            <span>Gollapelly.</span>
+                        </h1>
+
+                        <h2 class="hero-role">
+                            Software Engineer | Python Developer
+                        </h2>
+
+                        <p class="hero-description">
+                            Computer Science and Engineering graduate
+                            with hands-on experience in Python Full Stack
+                            Development, Manual Testing and Data Analytics.
+                            Passionate about building practical applications,
+                            solving problems and continuously learning
+                            new technologies.
+                        </p>
+
+                        <div class="hero-buttons">
+
+                            <a href="#projects" class="btn btn-primary">
+                                Explore My Work ↗
+                            </a>
+
+                            <a href="Venkatesh_Gollapelly_Software_Engineer.pdf"
+                                class="btn btn-outline" download>
+                                ↓ Download Resume
+                            </a>
+
+                        </div>
+
+                        <div class="hero-socials">
+
+                            <a href="https://github.com/Venkatesh-Techie"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                GitHub ↗
+                            </a>
+
+                            <a href="mailto:venkygollapelly4@gmail.com">
+                                Email ↗
+                            </a>
+
+                            <span>Hyderabad, India</span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DEVELOPER PROFILE CARD -->
+
+                    <div class="developer-card">
+
+                        <div class="window-header">
+
+                            <div class="window-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <span>developer.py</span>
+
+                        </div>
+
+                        <pre class="code-content"><code><span class="code-comment"># A little about me</span>
+
+<span class="code-purple">class</span> <span class="code-yellow">Developer</span>:
+
+    name = <span class="code-green">"Venkatesh Gollapelly"</span>
+
+    education = <span class="code-green">"B.Tech CSE - 2026"</span>
+
+    location = <span class="code-green">"Hyderabad, India"</span>
+
+    skills = [
+        <span class="code-green">"Python"</span>,
+        <span class="code-green">"Django"</span>,
+        <span class="code-green">"SQL & MySQL"</span>,
+        <span class="code-green">"Web Development"</span>,
+        <span class="code-green">"Manual Testing"</span>,
+        <span class="code-green">"Data Analytics"</span>,
+        <span class="code-green">"Git & GitHub"</span>
+    ]
+
+    live_projects = <span class="code-blue">3</span>
+
+    open_to_work = <span class="code-purple">True</span>
+
+    <span class="code-purple">def</span> <span class="code-yellow">goal</span>(self):
+        <span class="code-purple">return</span> <span class="code-green">"Learn. Build. Improve."</span></code></pre>
+
+                        <div class="window-footer">
+                            <span>● Python</span>
+                            <span>Ready to build</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ACHIEVEMENTS -->
+
+                <div class="stats">
+
+                    <div class="stat">
+                        <h2>7</h2>
+                        <p>Featured Projects</p>
+                    </div>
+
+                    <div class="stat">
+                        <h2>3</h2>
+                        <p>Live Applications</p>
+                    </div>
+
+                    <div class="stat">
+                        <h2>7 Months</h2>
+                        <p>Full Stack Training</p>
+                    </div>
+
+                    <div class="stat">
+                        <h2>24K+</h2>
+                        <p>Records Analyzed</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="section" id="about">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">01 / INTRODUCTION</span>
+                    <h2>About Me<span>.</span></h2>
+                    <p>My background, interests and professional goals.</p>
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="card about-content">
+
+                        <h3>Building skills. Creating solutions.</h3>
+
+                        <p>
+                            I am Venkatesh Gollapelly, a Computer Science
+                            and Engineering graduate from Jayamukhi
+                            Institute of Technological Sciences,
+                            graduating in 2026.
+                        </p>
+
+                        <p>
+                            I completed 7 months of Python Full Stack
+                            Development training and 3 months of
+                            Manual Testing training at JSpiders.
+                            My technical knowledge includes Python,
+                            SQL, MySQL, Django, HTML, CSS, JavaScript,
+                            MS Excel and software testing fundamentals.
+                        </p>
+
+                        <p>
+                            I am familiar with Git and GitHub for version
+                            control, source code management and project
+                            collaboration. I have developed and deployed
+                            Django applications using Render and hosted
+                            my personal portfolio using GitHub Pages.
+                        </p>
+
+                        <p>
+                            Through my projects and internships, I have
+                            gained practical exposure to web development,
+                            REST API integration, data analysis,
+                            debugging and software quality assurance.
+                        </p>
+
+                        <p>
+                            I am seeking an entry-level opportunity
+                            where I can apply my technical skills,
+                            contribute to real-world projects and grow
+                            as a software professional.
+                        </p>
+
+                    </div>
+
+                    <div class="card personal-details">
+
+                        <h3>Personal Details</h3>
+
+                        <div class="detail">
+                            <span>Full Name</span>
+                            <strong>Venkatesh Gollapelly</strong>
+                        </div>
+
+                        <div class="detail">
+                            <span>Qualification</span>
+                            <strong>B.Tech – CSE</strong>
+                        </div>
+
+                        <div class="detail">
+                            <span>Graduation</span>
+                            <strong>2026</strong>
+                        </div>
+
+                        <div class="detail">
+                            <span>Location</span>
+                            <strong>Hyderabad, Telangana</strong>
+                        </div>
+
+                        <div class="detail">
+                            <span>Experience Level</span>
+                            <strong>Fresher</strong>
+                        </div>
+
+                        <div class="detail">
+                            <span>Preferred Roles</span>
+                            <strong>
+                                Software Developer, Python Developer,
+                                QA Engineer, Data Analyst
+                            </strong>
+                        </div>
+
+                        <div class="detail">
+                            <span>Availability</span>
+                            <strong class="green-text">
+                                Open to Work
+                            </strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TECHNICAL SKILLS ================= -->
+
+        <section class="section alternate-section" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">02 / MY TOOLKIT</span>
+                    <h2>Technical Skills<span>.</span></h2>
+                    <p>Technologies and tools I have worked with.</p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="card skill-card">
+                        <div class="skill-icon">&lt;/&gt;</div>
+                        <h3>Programming</h3>
+                        <div class="tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">OOP</span>
+                            <span class="tag">Exception Handling</span>
+                            <span class="tag">Problem Solving</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <div class="skill-icon">DB</div>
+                        <h3>Databases</h3>
+                        <div class="tags">
+                            <span class="tag">SQL</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">Joins</span>
+                            <span class="tag">Subqueries</span>
+                            <span class="tag">Aggregate Functions</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <div class="skill-icon">UI</div>
+                        <h3>Frontend Development</h3>
+                        <div class="tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Responsive Design</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <div class="skill-icon">API</div>
+                        <h3>Backend Development</h3>
+                        <div class="tags">
+                            <span class="tag">Django</span>
+                            <span class="tag">Django Templates</span>
+                            <span class="tag">REST API Integration</span>
+                            <span class="tag">Form Handling</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <div class="skill-icon">QA</div>
+                        <h3>Software Testing</h3>
+                        <div class="tags">
+                            <span class="tag">Manual Testing</span>
+                            <span class="tag">SDLC</span>
+                            <span class="tag">STLC</span>
+                            <span class="tag">Test Case Design</span>
+                            <span class="tag">Bug Reporting</span>
+                            <span class="tag">Functional Testing</span>
+                            <span class="tag">Regression Testing</span>
+                            <span class="tag">Debugging</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <div class="skill-icon">DA</div>
+                        <h3>Data Analytics</h3>
+                        <div class="tags">
+                            <span class="tag">MS Excel</span>
+                            <span class="tag">Pandas</span>
+                            <span class="tag">Power BI</span>
+                            <span class="tag">Pivot Tables</span>
+                            <span class="tag">Data Cleaning</span>
+                            <span class="tag">Data Visualization</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <div class="skill-icon">Git</div>
+                        <h3>Version Control & Deployment</h3>
+                        <div class="tags">
+                            <span class="tag">Git</span>
+                            <span class="tag">GitHub</span>
+                            <span class="tag">GitHub Pages</span>
+                            <span class="tag">Render</span>
+                            <span class="tag">VS Code</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <div class="skill-icon">AI</div>
+                        <h3>AI-Assisted Development</h3>
+                        <div class="tags">
+                            <span class="tag">ChatGPT</span>
+                            <span class="tag">Claude</span>
+                            <span class="tag">Google Gemini</span>
+                            <span class="tag">AI-Assisted Debugging</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROJECTS ================= -->
+
+        <section class="section" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">03 / SELECTED WORK</span>
+                    <h2>Featured Projects<span>.</span></h2>
+                    <p>
+                        Practical applications demonstrating my development,
+                        problem-solving and analytical skills.
+                    </p>
+                </div>
+
+                <div class="project-section-title">
+                    <h3>Live Web Applications</h3>
+                    <span class="live-count">3 Deployed Projects</span>
+                </div>
+
+                <div class="projects-grid live-projects-grid">
+
+
+                    <!-- PROJECT 1: WEATHER APP -->
+
+                    <article class="card project-card">
+
+                        <div class="project-image weather-cover">
+
+                            <img src="./weather.webp.png"
+                                alt="Real-Time Weather App screenshot"
+                                loading="lazy">
+
+                            <span class="live-badge">
+                                ● Live Project
+                            </span>
+
+                        </div>
+
+                        <div class="project-body">
+
+                            <span class="project-category">
+                                DJANGO / API INTEGRATION
+                            </span>
+
+                            <h3>Real-Time Weather Forecast App</h3>
+
+                            <p>
+                                A responsive weather forecasting application
+                                that fetches and displays live weather
+                                conditions for cities worldwide.
+                            </p>
+
+                            <ul class="project-features">
+
+                                <li>
+                                    Integrated a REST API for real-time
+                                    city-based weather searches.
+                                </li>
+
+                                <li>
+                                    Displays 10+ weather details including
+                                    temperature, humidity, pressure
+                                    and wind speed.
+                                </li>
+
+                                <li>
+                                    Developed a mobile-friendly interface
+                                    and deployed it on Render.
+                                </li>
+
+                            </ul>
+
+                            <div class="tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Django</span>
+                                <span class="tag">REST API</span>
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">Render</span>
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://django-weather-app-9izd.onrender.com/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-primary">
+                                    Live Demo ↗
+                                </a>
+
+                                <a href="https://github.com/Venkatesh-Techie/django-weather-app"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-outline">
+                                    Source Code
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 2: SPOTIFY CLONE -->
+
+                    <article class="card project-card">
+
+                        <div class="project-image spotify-cover">
+
+                            <img src="./spotify.webp.png"
+                                alt="Spotify Clone music player screenshot"
+                                loading="lazy">
+
+                            <span class="live-badge">
+                                ● Live Project
+                            </span>
+
+                        </div>
+
+                        <div class="project-body">
+
+                            <span class="project-category">
+                                FULL STACK / MEDIA PLAYER
+                            </span>
+
+                            <h3>Spotify Clone – Music & Media Streaming</h3>
+
+                            <p>
+                                A Spotify-inspired educational web
+                                application featuring music and video
+                                playback with interactive player controls.
+                            </p>
+
+                            <ul class="project-features">
+
+                                <li>
+                                    Implemented play, pause and track
+                                    switching for audio and video.
+                                </li>
+
+                                <li>
+                                    Developed interactive volume controls,
+                                    progress bars and album playlist cards.
+                                </li>
+
+                                <li>
+                                    Built a responsive dark-themed interface
+                                    and deployed it on Render.
+                                </li>
+
+                            </ul>
+
+                            <div class="tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Django</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">Render</span>
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://spotify-clone-471i.onrender.com/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-primary">
+                                    Live Demo ↗
+                                </a>
+
+                                <a href="https://github.com/Venkatesh-Techie/Spotify_Clone"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-outline">
+                                    Source Code
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 3: TEXT ANALYZER -->
+
+                    <article class="card project-card">
+
+                        <div class="project-image text-cover">
+
+                            <img src="./text-analyzer.webp.png"
+                                alt="Text Analyzer web application screenshot"
+                                loading="lazy">
+
+                            <span class="live-badge">
+                                ● Live Project
+                            </span>
+
+                        </div>
+
+                        <div class="project-body">
+
+                            <span class="project-category">
+                                PYTHON / TEXT PROCESSING
+                            </span>
+
+                            <h3>Text Analyzer – Web Text Utility</h3>
+
+                            <p>
+                                A Django-based web utility for cleaning,
+                                formatting and analyzing user-entered
+                                text using Python string processing.
+                            </p>
+
+                            <ul class="project-features">
+
+                                <li>
+                                    Removes punctuation, extra spaces
+                                    and line breaks with text case conversion.
+                                </li>
+
+                                <li>
+                                    Provides instant character and word
+                                    counting functionality.
+                                </li>
+
+                                <li>
+                                    Generates clean, copy-ready results
+                                    through a web interface.
+                                </li>
+
+                            </ul>
+
+                            <div class="tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Django</span>
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">Render</span>
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://text-analyzer-cm63.onrender.com/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-primary">
+                                    Live Demo ↗
+                                </a>
+
+                                <a href="https://github.com/Venkatesh-Techie/Text_Analyzer"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-outline">
+                                    Source Code
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <p class="hosting-note">
+                    ⓘ Live applications are hosted on Render.
+                    Initial loading may take a moment after inactivity.
                 </p>
 
-                <p class="location">
-                    📍 Hyderabad, Telangana, India
-                </p>
 
-                <div class="buttons">
+                <!-- ADDITIONAL PROJECTS -->
 
-                    <a href="#projects" class="btn btn-primary">
-                        Explore My Work →
-                    </a>
+                <div class="project-section-title additional-title">
+                    <h3>Additional Projects</h3>
+                    <span>Development & Analytics</span>
+                </div>
 
-                    <a href="Venkatesh_Gollapelly_Software_Engineer.pdf" download
-                        class="btn btn-outline">
-                        ↓ Download Resume
-                    </a>
+                <div class="projects-grid additional-projects-grid">
+
+
+                    <!-- PROJECT 4: JOB PORTAL -->
+
+                    <article class="card project-card simple-project">
+
+                        <div class="project-body">
+
+                            <div class="project-symbol">01</div>
+
+                            <span class="project-category">
+                                WEB DEVELOPMENT
+                            </span>
+
+                            <h3>Job Portal</h3>
+
+                            <p>
+                                A web application designed to connect
+                                job seekers with employment opportunities
+                                through an organized interface.
+                            </p>
+
+                            <ul class="project-features">
+
+                                <li>
+                                    Developed web pages for displaying
+                                    job opportunities.
+                                </li>
+
+                                <li>
+                                    Designed user-friendly interfaces
+                                    for browsing job listings.
+                                </li>
+
+                                <li>
+                                    Applied full-stack development
+                                    concepts through practical implementation.
+                                </li>
+
+                            </ul>
+
+                            <div class="tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Django</span>
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 5: SALES ANALYSIS -->
+
+                    <article class="card project-card simple-project">
+
+                        <div class="project-body">
+
+                            <div class="project-symbol">02</div>
+
+                            <span class="project-category">
+                                DATA ANALYTICS
+                            </span>
+
+                            <h3>Sales Data Analysis</h3>
+
+                            <p>
+                                An analytical project focused on
+                                identifying sales trends, revenue patterns
+                                and product performance.
+                            </p>
+
+                            <ul class="project-features">
+
+                                <li>
+                                    Designed and queried a MySQL database
+                                    with 5+ tables and 10,000+ sales records.
+                                </li>
+
+                                <li>
+                                    Wrote 15+ SQL queries using joins,
+                                    grouping and aggregate functions.
+                                </li>
+
+                                <li>
+                                    Automated data cleaning and processing
+                                    using Python Pandas.
+                                </li>
+
+                                <li>
+                                    Built Power BI dashboards and Excel
+                                    reports to visualize key sales metrics.
+                                </li>
+
+                            </ul>
+
+                            <div class="tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">SQL</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">Excel</span>
+                                <span class="tag">Power BI</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 6: CUSTOMER CHURN -->
+
+                    <article class="card project-card simple-project">
+
+                        <div class="project-body">
+
+                            <div class="project-symbol">03</div>
+
+                            <span class="project-category">
+                                DATA ANALYTICS
+                            </span>
+
+                            <h3>Customer Churn Analysis</h3>
+
+                            <p>
+                                A customer behavior analysis project
+                                focused on identifying churn patterns
+                                and high-risk customer segments.
+                            </p>
+
+                            <ul class="project-features">
+
+                                <li>
+                                    Analyzed 5,000+ customer records
+                                    to identify churn patterns.
+                                </li>
+
+                                <li>
+                                    Cleaned missing values, duplicates
+                                    and outliers across 10+ features.
+                                </li>
+
+                                <li>
+                                    Applied SQL queries for customer
+                                    segmentation and behavior analysis.
+                                </li>
+
+                                <li>
+                                    Developed Power BI dashboards
+                                    and Excel reports for business insights.
+                                </li>
+
+                            </ul>
+
+                            <div class="tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">SQL</span>
+                                <span class="tag">Excel</span>
+                                <span class="tag">Power BI</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT 7: FOOD ORDERING WEBSITE -->
+
+                    <article class="card project-card simple-project">
+
+                        <div class="project-body">
+
+                            <div class="project-symbol">04</div>
+
+                            <span class="project-category">
+                                FRONTEND DEVELOPMENT
+                            </span>
+
+                            <h3>Online Food Ordering Website</h3>
+
+                            <p>
+                                A frontend web project that demonstrates
+                                an online food ordering interface with
+                                organized food categories and menu items.
+                            </p>
+
+                            <ul class="project-features">
+
+                                <li>
+                                    Designed a visually appealing food
+                                    menu and product listing interface.
+                                </li>
+
+                                <li>
+                                    Developed web pages using HTML,
+                                    CSS and JavaScript.
+                                </li>
+
+                                <li>
+                                    Focused on user experience,
+                                    layout and responsive web design.
+                                </li>
+
+                            </ul>
+
+                            <div class="tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Frontend</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="github-cta">
+
+                    <div>
+                        <h3>Want to explore more of my work?</h3>
+                        <p>
+                            Visit my GitHub profile to explore my
+                            repositories and coding journey.
+                        </p>
+                    </div>
 
                     <a href="https://github.com/Venkatesh-Techie"
                         target="_blank"
                         rel="noopener noreferrer"
                         class="btn btn-outline">
-                        GitHub ↗
-                    </a>
-
-                    <a href="https://linkedin.com/in/venkatesh22-/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="btn btn-outline">
-                        LinkedIn ↗
+                        View GitHub Profile ↗
                     </a>
 
                 </div>
 
             </div>
 
-            <!-- DEVELOPER CARD -->
-
-            <div class="developer-card">
-
-                <div class="window-bar">
-                    <span class="dot red"></span>
-                    <span class="dot yellow"></span>
-                    <span class="dot green"></span>
-                    <span class="filename">developer.py</span>
-                </div>
-
-<pre><span class="code-keyword">class</span> Developer:
-
-    name = <span class="code-string">"Venkatesh Gollapelly"</span>
-    education = <span class="code-string">"B.Tech CSE"</span>
-    graduation = <span class="code-string">2026</span>
-
-    skills = [
-        <span class="code-string">"Python"</span>,
-        <span class="code-string">"SQL &amp; MySQL"</span>,
-        <span class="code-string">"HTML5, CSS3, JavaScript"</span>,
-        <span class="code-string">"Django (Basics)"</span>,
-        <span class="code-string">"MS Excel"</span>,
-        <span class="code-string">"Power BI"</span>,
-        <span class="code-string">"Pandas"</span>,
-        <span class="code-string">"Data Analytics"</span>,
-        <span class="code-string">"SDLC &amp; Debugging"</span>,
-        <span class="code-string">"Manual Testing Fundamentals"</span>,
-        <span class="code-string">"Git &amp; GitHub"</span>
-    ]
-
-    ai_tools = [
-        <span class="code-string">"ChatGPT"</span>,
-        <span class="code-string">"Claude"</span>,
-        <span class="code-string">"Google Gemini"</span>
-    ]
-
-    open_to_work = <span class="code-keyword">True</span>
-</pre>
-
-            </div>
-
         </section>
 
-<!-- ACHIEVEMENTS -->
 
-<div class="stats">
+        <!-- ================= EXPERIENCE ================= -->
 
-    <div class="stat">
-        <h2>4</h2>
-        <p>Featured Projects</p>
-    </div>
+        <section class="section alternate-section" id="experience">
 
-    <div class="stat">
-        <h2>4</h2>
-        <p>Training &amp; Internship Experiences</p>
-    </div>
+            <div class="container">
 
-    <div class="stat">
-        <h2>100+</h2>
-        <p>SQL Queries Written</p>
-    </div>
-
-    <div class="stat">
-        <h2>24K+</h2>
-        <p>Records Analyzed</p>
-    </div>
-
-</div>
-
-        <!-- ABOUT ME -->
-
-        <section id="about">
-
-            <span class="section-label">01 / Introduction</span>
-
-            <h2 class="section-title">About Me</h2>
-
-            <div class="about-content">
-
-                <div class="card">
-
-                    <h3>Who am I?</h3>
-
+                <div class="section-heading">
+                    <span class="section-label">04 / MY JOURNEY</span>
+                    <h2>Training & Internship<span>.</span></h2>
                     <p>
-                        I am a Computer Science and Engineering
-                        graduate from Jayamukhi Institute of
-                        Technological Sciences, graduating in 2026,
-                        with a strong interest in Software Development
-                        and Data Analytics.
+                        Practical learning and hands-on technical experience.
                     </p>
-
-                    <p>
-                        I have completed 7 months of Python Full Stack
-                        Development training at JSpiders, a 6-week
-                        Web Development internship through Edunet
-                        Foundation in collaboration with EY GDS and
-                        AICTE, and a Data Analysis internship at
-                        Cognifyz Technologies.
-                    </p>
-
-                    <p>
-                        My technical knowledge includes Python,
-                        Django, SQL, MySQL, HTML5, CSS3, JavaScript,
-                        MS Excel, Power BI, Pandas, SDLC, debugging,
-                        manual testing fundamentals and version
-                        control tools such as Git and GitHub.
-                    </p>
-
-                    <p>
-                        I enjoy building responsive web applications,
-                        analyzing datasets, creating interactive
-                        dashboards and transforming data into
-                        meaningful business insights.
-                    </p>
-
-                    <p>
-                        I am seeking entry-level opportunities in
-                        Software Engineering, Python Full Stack
-                        Development and Data Analytics where I can
-                        apply my technical and problem-solving skills
-                        while continuously learning and growing.
-                    </p>
-
                 </div>
 
-                <div class="card">
+                <div class="timeline">
 
-                    <h3>Personal Information</h3>
 
-                    <ul class="details">
+                    <!-- PYTHON FULL STACK TRAINING -->
 
-                        <li>
-                            <strong>Name:</strong>
-                            Venkatesh Gollapelly
-                        </li>
+                    <article class="timeline-item card">
 
-                        <li>
-                            <strong>Degree:</strong> B.Tech CSE
-                        </li>
+                        <div class="timeline-top">
+                            <span class="date">
+                                March 2026 – October 2026
+                            </span>
 
-                        <li>
-                            <strong>Graduation:</strong> 2026
-                        </li>
+                            <span class="type-label">Training</span>
+                        </div>
 
-                        <li>
-                            <strong>Location:</strong>
-                            Hyderabad, Telangana
-                        </li>
+                        <h3>Python Full Stack Development</h3>
 
-                        <li>
-                            <strong>Experience:</strong> Fresher
-                        </li>
-
-                        <li>
-                            <strong>Internships:</strong>
-                            Web Development, Manual Testing &amp; Data Analysis
-                        </li>
-
-                        <li>
-                            <strong>Status:</strong>
-                            <span class="available">Open to Work</span>
-                        </li>
-
-                    </ul>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- TECHNICAL SKILLS -->
-
-        <section id="skills">
-
-            <span class="section-label">02 / My Expertise</span>
-
-            <h2 class="section-title">Technical Skills</h2>
-
-            <div class="grid">
-
-                <!-- PROGRAMMING -->
-
-                <div class="card">
-
-                    <div class="skill-icon">🐍</div>
-
-                    <h3>Programming</h3>
-
-                    <p>
-                        Programming fundamentals, object-oriented
-                        programming and problem-solving techniques.
-                    </p>
-
-                    <div class="tags">
-                        <span class="tag">Python</span>
-                        <span class="tag">OOP</span>
-                        <span class="tag">Exception Handling</span>
-                    </div>
-
-                </div>
-
-                <!-- FRONTEND -->
-
-                <div class="card">
-
-                    <div class="skill-icon">💻</div>
-
-                    <h3>Frontend Development</h3>
-
-                    <p>
-                        Building responsive and interactive
-                        user interfaces for web applications.
-                    </p>
-
-                    <div class="tags">
-                        <span class="tag">HTML5</span>
-                        <span class="tag">CSS3</span>
-                        <span class="tag">JavaScript</span>
-                        <span class="tag">Responsive Design</span>
-                    </div>
-
-                </div>
-
-                <!-- BACKEND -->
-
-                <div class="card">
-
-                    <div class="skill-icon">⚙️</div>
-
-                    <h3>Backend Development</h3>
-
-                    <p>
-                        Web application development and
-                        server-side programming fundamentals.
-                    </p>
-
-                    <div class="tags">
-                        <span class="tag">Django (Basics)</span>
-                        <span class="tag">Django ORM</span>
-                        <span class="tag">Authentication</span>
-                    </div>
-
-                </div>
-
-                <!-- DATABASE -->
-
-                <div class="card">
-
-                    <div class="skill-icon">🗄️</div>
-
-                    <h3>Database Management</h3>
-
-                    <p>
-                        Relational database management,
-                        SQL queries and data retrieval.
-                    </p>
-
-                    <div class="tags">
-                        <span class="tag">SQL</span>
-                        <span class="tag">MySQL</span>
-                        <span class="tag">Joins</span>
-                        <span class="tag">Subqueries</span>
-                        <span class="tag">Aggregate Functions</span>
-                    </div>
-
-                </div>
-
-                <!-- DATA ANALYTICS -->
-
-                <div class="card">
-
-                    <div class="skill-icon">📊</div>
-
-                    <h3>Data Analytics</h3>
-
-                    <p>
-                        Data cleaning, preprocessing,
-                        exploratory analysis and identifying
-                        meaningful business insights.
-                    </p>
-
-                    <div class="tags">
-                        <span class="tag">Python</span>
-                        <span class="tag">Pandas</span>
-                        <span class="tag">SQL</span>
-                        <span class="tag">Data Cleaning</span>
-                        <span class="tag">Data Analysis</span>
-                    </div>
-
-                </div>
-
-                <!-- VISUALIZATION -->
-
-                <div class="card">
-
-                    <div class="skill-icon">📈</div>
-
-                    <h3>Data Visualization &amp; Reporting</h3>
-
-                    <p>
-                        Creating interactive dashboards,
-                        spreadsheet reports and visualizations.
-                    </p>
-
-                    <div class="tags">
-                        <span class="tag">MS Excel</span>
-                        <span class="tag">Power BI</span>
-                        <span class="tag">Pivot Tables</span>
-                        <span class="tag">Charts</span>
-                        <span class="tag">Dashboards</span>
-                    </div>
-
-                </div>
-
-                <!-- SOFTWARE ENGINEERING -->
-
-                <div class="card">
-
-                    <div class="skill-icon">🛠️</div>
-
-                    <h3>Software Engineering &amp; Testing</h3>
-
-                    <p>
-                        Software development lifecycle,
-                        debugging and quality assurance
-                        fundamentals.
-                    </p>
-
-                    <div class="tags">
-                        <span class="tag">SDLC</span>
-                        <span class="tag">Debugging</span>
-                        <span class="tag">Manual Testing Fundamentals</span>
-                    </div>
-
-                </div>
-
-                <!-- VERSION CONTROL -->
-
-                <div class="card">
-
-                    <div class="skill-icon">🔀</div>
-
-                    <h3>Version Control</h3>
-
-                    <p>
-                        Familiar with source code management,
-                        repository management and collaboration.
-                    </p>
-
-                    <div class="tags">
-                        <span class="tag">Git</span>
-                        <span class="tag">GitHub</span>
-                    </div>
-
-                </div>
-
-                <!-- AI TOOLS -->
-
-                <div class="card">
-
-                    <div class="skill-icon">🤖</div>
-
-                    <h3>AI Tools</h3>
-
-                    <p>
-                        Familiar with AI-assisted learning,
-                        development and productivity tools.
-                    </p>
-
-                    <div class="tags">
-                        <span class="tag">ChatGPT</span>
-                        <span class="tag">Claude</span>
-                        <span class="tag">Google Gemini</span>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- EXPERIENCE -->
-
-        <section id="experience">
-
-            <span class="section-label">03 / My Journey</span>
-
-            <h2 class="section-title">
-                Training &amp; Internship
-            </h2>
-
-            <div class="timeline">
-
-                <!-- JSPIDERS -->
-
-                <div class="timeline-item card">
-
-                    <span class="date">
-                        March 2026 – October 2026
-                    </span>
-
-                    <h3>Python Full Stack Development</h3>
-
-                    <p class="company">
-                        JSpiders – Training &amp; Deployment Institute
-                    </p>
-
-                    <ul>
-
-                        <li>
-                            Completed 7 months of hands-on full-stack
-                            training across Python, Django, MySQL,
-                            HTML5, CSS3 and JavaScript.
-                        </li>
-
-                        <li>
-                            Developed 10+ modular Python console
-                            and web applications using OOP,
-                            exception handling and debugging.
-                        </li>
-
-                        <li>
-                            Wrote and optimized 100+ SQL queries
-                            using joins, subqueries and indexing
-                            for relational database management.
-                        </li>
-
-                    </ul>
-
-                    <div class="tags">
-                        <span class="tag">Python</span>
-                        <span class="tag">Django</span>
-                        <span class="tag">MySQL</span>
-                        <span class="tag">Web Development</span>
-                    </div>
-
-                </div>
-         <!-- MANUAL TESTING TRAINING -->
-
-        <div class="timeline-item card">
-
-                   <span class="date">
-                        March 2026 – May 2026
-                    </span>
-
-            <h3>Manual Testing</h3>
-
-            <p class="company">
-                 JSpiders – Training &amp; Deployment Institute
-            </p>
-
-    <ul>
-        <li>
-            Completed 3 months of Manual Testing training,
-            focusing on software quality assurance and
-            testing fundamentals.
-        </li>
-
-        <li>
-            Gained knowledge of the Software Development
-            Life Cycle (SDLC) and Software Testing
-            Life Cycle (STLC).
-        </li>
-
-        <li>
-            Learned test case design, test execution,
-            defect identification and bug reporting.
-        </li>
-
-        <li>
-            Gained knowledge of Functional Testing,
-            Regression Testing, Smoke Testing and
-            Sanity Testing.
-        </li>
-    </ul>
-
-    <div class="tags">
-        <span class="tag">Manual Testing</span>
-        <span class="tag">SDLC</span>
-        <span class="tag">STLC</span>
-        <span class="tag">Test Cases</span>
-        <span class="tag">Bug Reporting</span>
-        <span class="tag">Functional Testing</span>
-        <span class="tag">Regression Testing</span>
-        <span class="tag">Quality Assurance</span>
-    </div>
-
-</div>
-
-                <!-- COGNIFYZ -->
-
-                <div class="timeline-item card">
-
-                    <span class="date">
-                        January 2026 – February 2026
-                    </span>
-
-                    <h3>Data Analysis Intern</h3>
-
-                    <p class="company">
-                        Cognifyz Technologies | Remote
-                    </p>
-
-                    <ul>
-
-                        <li>
-                            Analyzed 9,551+ restaurant records
-                            using Excel, SQL and Python to
-                            generate business insights and support
-                            data-driven decision-making.
-                        </li>
-
-                        <li>
-                            Created 15+ Pivot Tables, 10+ charts
-                            and interactive dashboards to analyze
-                            restaurant ratings, customer votes,
-                            pricing and service availability.
-                        </li>
-
-                        <li>
-                            Performed trend and customer behavior
-                            analysis across multiple price segments,
-                            identifying patterns in online delivery,
-                            table booking and customer preferences.
-                        </li>
-
-                    </ul>
-
-                    <div class="tags">
-                        <span class="tag">Python</span>
-                        <span class="tag">SQL</span>
-                        <span class="tag">MS Excel</span>
-                        <span class="tag">Data Analysis</span>
-                        <span class="tag">Pivot Tables</span>
-                        <span class="tag">Data Visualization</span>
-                    </div>
-
-                </div>
-
-                <!-- EDUNET -->
-
-                <div class="timeline-item card">
-
-                    <span class="date">
-                        March 2025 – April 2025
-                    </span>
-
-                    <h3>Web Development Intern</h3>
-
-                    <p class="company">
-                        Edunet Foundation | EY GDS | AICTE
-                    </p>
-
-                    <ul>
-
-                        <li>
-                            Completed a 6-week intensive web
-                            development internship under the
-                            Next Gen Employability Program.
-                        </li>
-
-                        <li>
-                            Built responsive frontend components
-                            and practiced end-to-end modern
-                            web application workflows.
-                        </li>
-
-                    </ul>
-
-                    <div class="tags">
-                        <span class="tag">Web Development</span>
-                        <span class="tag">Responsive Design</span>
-                        <span class="tag">Frontend</span>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- PROJECTS -->
-
-        <section id="projects">
-
-            <span class="section-label">04 / Featured Work</span>
-
-            <h2 class="section-title">My Projects</h2>
-
-            <div class="projects-grid">
-
-                <!-- PROJECT 01 -->
-
-                <article class="card project">
-
-                    <div class="project-banner">
-                        💼
-                    </div>
-
-                    <div class="project-content">
-
-                        <span class="project-number">
-                            PROJECT 01 / FULL STACK
-                        </span>
-
-                        <h3>Job Portal Web Application</h3>
-
-                        <p>
-                            A full-stack recruitment platform
-                            connecting job seekers and recruiters.
+                        <p class="company">
+                            JSpiders – Training & Deployment Institute
                         </p>
 
-                        <ul>
+                        <ul class="experience-list">
 
                             <li>
-                                Developed role-based access control
-                                for recruiters and job seekers.
+                                Completed 7 months of hands-on full-stack
+                                training across Python, Django, MySQL,
+                                HTML5, CSS3 and JavaScript.
                             </li>
 
                             <li>
-                                Built registration, authentication,
-                                job posting and filtered search.
+                                Developed Python console and web
+                                applications using object-oriented
+                                programming, exception handling and debugging.
                             </li>
 
                             <li>
-                                Implemented application status
-                                tracking using Django ORM.
+                                Practiced SQL queries using joins,
+                                subqueries and aggregate functions
+                                for relational database management.
                             </li>
 
                             <li>
-                                Structured normalized MySQL tables
-                                to maintain data integrity across
-                                user profiles and job listings.
+                                Applied web development concepts
+                                through practical projects and exercises.
                             </li>
 
                         </ul>
@@ -758,216 +1021,106 @@
                             <span class="tag">Python</span>
                             <span class="tag">Django</span>
                             <span class="tag">MySQL</span>
-                            <span class="tag">HTML5</span>
-                            <span class="tag">CSS3</span>
-                            <span class="tag">JavaScript</span>
+                            <span class="tag">Web Development</span>
                         </div>
 
-                        <a class="project-link"
-                            href="https://github.com/Venkatesh-Techie"
-                            target="_blank"
-                            rel="noopener noreferrer">
-                            Visit GitHub Profile ↗
-                        </a>
+                    </article>
 
-                    </div>
 
-                </article>
+                    <!-- MANUAL TESTING TRAINING -->
 
-                <!-- PROJECT 02 -->
+                    <article class="timeline-item card">
 
-                <article class="card project">
+                        <div class="timeline-top">
+                            <span class="date">3 Months Training</span>
+                            <span class="type-label">Training</span>
+                        </div>
 
-                    <div class="project-banner food-banner">
-                        🍔
-                    </div>
+                        <h3>Manual Testing</h3>
 
-                    <div class="project-content">
-
-                        <span class="project-number">
-                            PROJECT 02 / FRONTEND
-                        </span>
-
-                        <h3>Online Food Ordering Website</h3>
-
-                        <p>
-                            A mobile-responsive frontend website
-                            designed for an online food ordering
-                            experience.
+                        <p class="company">
+                            JSpiders – Training & Deployment Institute
                         </p>
 
-                        <ul>
+                        <ul class="experience-list">
 
                             <li>
-                                Designed a multi-page responsive
-                                website interface.
+                                Completed 3 months of Manual Testing
+                                training with a focus on software
+                                quality assurance and testing fundamentals.
                             </li>
 
                             <li>
-                                Implemented interactive food
-                                menu filtering functionality.
+                                Gained knowledge of the Software
+                                Development Life Cycle (SDLC) and
+                                Software Testing Life Cycle (STLC).
                             </li>
 
                             <li>
-                                Developed dynamic shopping cart
-                                calculations using JavaScript.
+                                Learned test case design, test execution,
+                                defect identification and bug reporting.
                             </li>
 
                             <li>
-                                Implemented form validation
-                                to improve user experience.
+                                Studied Functional, Regression,
+                                Smoke and Sanity Testing concepts.
                             </li>
 
                         </ul>
 
                         <div class="tags">
-                            <span class="tag">HTML5</span>
-                            <span class="tag">CSS3</span>
-                            <span class="tag">JavaScript</span>
+                            <span class="tag">Manual Testing</span>
+                            <span class="tag">SDLC</span>
+                            <span class="tag">STLC</span>
+                            <span class="tag">Test Cases</span>
+                            <span class="tag">Bug Reporting</span>
+                            <span class="tag">Quality Assurance</span>
                         </div>
 
-                        <a class="project-link"
-                            href="https://github.com/Venkatesh-Techie"
-                            target="_blank"
-                            rel="noopener noreferrer">
-                            Visit GitHub Profile ↗
-                        </a>
+                    </article>
 
-                    </div>
 
-                </article>
+                    <!-- DATA ANALYSIS INTERNSHIP -->
 
-                <!-- PROJECT 03 -->
+                    <article class="timeline-item card">
 
-                <article class="card project">
+                        <div class="timeline-top">
 
-                    <div class="project-banner sales-banner">
-                        📊
-                    </div>
+                            <span class="date">
+                                January 2026 – February 2026
+                            </span>
 
-                    <div class="project-content">
+                            <span class="type-label">Internship</span>
 
-                        <span class="project-number">
-                            PROJECT 03 / DATA ANALYTICS
-                        </span>
-
-                        <h3>Sales Data Analysis</h3>
-
-                        <p>
-                            An end-to-end data analytics project
-                            focused on sales performance, revenue
-                            trends and business intelligence.
-                        </p>
-
-                        <ul>
-
-                            <li>
-                                Designed and queried a MySQL
-                                database with 5+ tables and
-                                10,000+ sales records.
-                            </li>
-
-                            <li>
-                                Wrote 15+ SQL queries using JOIN,
-                                GROUP BY and aggregate functions
-                                to generate product-wise and
-                                monthly sales insights.
-                            </li>
-
-                            <li>
-                                Automated data processing using
-                                Python (Pandas) to clean and
-                                analyze large datasets efficiently.
-                            </li>
-
-                            <li>
-                                Built interactive Power BI
-                                dashboards to visualize sales
-                                trends, product performance
-                                and revenue comparisons.
-                            </li>
-
-                            <li>
-                                Created Excel reports to summarize
-                                key metrics and support data-driven
-                                decision-making.
-                            </li>
-
-                        </ul>
-
-                        <div class="tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">Pandas</span>
-                            <span class="tag">SQL</span>
-                            <span class="tag">MySQL</span>
-                            <span class="tag">MS Excel</span>
-                            <span class="tag">Power BI</span>
                         </div>
 
-                        <a class="project-link"
-                            href="https://github.com/Venkatesh-Techie"
-                            target="_blank"
-                            rel="noopener noreferrer">
-                            Visit GitHub Profile ↗
-                        </a>
+                        <h3>Data Analysis Intern</h3>
 
-                    </div>
-
-                </article>
-
-                <!-- PROJECT 04 -->
-
-                <article class="card project">
-
-                    <div class="project-banner churn-banner">
-                        📈
-                    </div>
-
-                    <div class="project-content">
-
-                        <span class="project-number">
-                            PROJECT 04 / DATA ANALYTICS
-                        </span>
-
-                        <h3>Customer Churn Analysis</h3>
-
-                        <p>
-                            A data analytics project focused on
-                            identifying customer churn patterns,
-                            high-risk segments and customer
-                            retention insights.
+                        <p class="company">
+                            Cognifyz Technologies | Remote
                         </p>
 
-                        <ul>
+                        <ul class="experience-list">
 
                             <li>
-                                Analyzed 5,000+ customer records
-                                to identify churn patterns and
-                                high-risk segments.
+                                Analyzed 9,551+ restaurant records using
+                                Excel, SQL and Python to generate
+                                business insights and support
+                                data-driven decision-making.
                             </li>
 
                             <li>
-                                Cleaned and preprocessed data by
-                                handling missing values, duplicates
-                                and outliers across 10+ features.
+                                Created 15+ Pivot Tables, 10+ charts
+                                and interactive dashboards to analyze
+                                restaurant ratings, customer votes,
+                                pricing and service availability.
                             </li>
 
                             <li>
-                                Applied SQL queries to segment
-                                customers based on tenure, usage
-                                behavior and service categories.
-                            </li>
-
-                            <li>
-                                Developed Power BI dashboards to
-                                track churn trends and customer
-                                segmentation insights.
-                            </li>
-
-                            <li>
-                                Generated Excel reports and
-                                visualizations to communicate
-                                findings and business insights.
+                                Performed trend and customer behavior
+                                analysis across multiple price segments,
+                                identifying patterns in online delivery,
+                                table booking and customer preferences.
                             </li>
 
                         </ul>
@@ -976,304 +1129,289 @@
                             <span class="tag">Python</span>
                             <span class="tag">SQL</span>
                             <span class="tag">MS Excel</span>
-                            <span class="tag">Power BI</span>
-                            <span class="tag">Data Cleaning</span>
-                            <span class="tag">Data Visualization</span>
+                            <span class="tag">Data Analysis</span>
+                            <span class="tag">Dashboards</span>
                         </div>
 
-                        <a class="project-link"
-                            href="https://github.com/Venkatesh-Techie"
-                            target="_blank"
-                            rel="noopener noreferrer">
-                            Visit GitHub Profile ↗
-                        </a>
+                    </article>
 
-                    </div>
 
-                </article>
+                    <!-- WEB DEVELOPMENT INTERNSHIP -->
+
+                    <article class="timeline-item card">
+
+                        <div class="timeline-top">
+                            <span class="date">6 Weeks Internship</span>
+                            <span class="type-label">Internship</span>
+                        </div>
+
+                        <h3>Web Development Intern</h3>
+
+                        <p class="company">
+                            Edunet Foundation | EY GDS | AICTE
+                        </p>
+
+                        <ul class="experience-list">
+
+                            <li>
+                                Completed a 6-week web development
+                                internship focused on practical
+                                website development.
+                            </li>
+
+                            <li>
+                                Developed web interfaces using HTML,
+                                CSS and JavaScript.
+                            </li>
+
+                            <li>
+                                Gained practical exposure to frontend
+                                development, debugging and responsive
+                                web design.
+                            </li>
+
+                        </ul>
+
+                        <div class="tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Web Development</span>
+                        </div>
+
+                    </article>
+
+                </div>
 
             </div>
 
         </section>
 
-        <!-- EDUCATION -->
 
-        <section id="education">
+        <!-- ================= EDUCATION ================= -->
 
-            <span class="section-label">
-                05 / Academic Background
-            </span>
+        <section class="section" id="education">
 
-            <h2 class="section-title">Education</h2>
+            <div class="container">
 
-            <div class="grid">
+                <div class="section-heading">
+                    <span class="section-label">05 / ACADEMICS</span>
+                    <h2>Education<span>.</span></h2>
+                    <p>My academic background and qualifications.</p>
+                </div>
 
-                <div class="card">
+                <div class="education-grid">
 
-                    <span class="date">2022 – 2026</span>
+                    <article class="card education-card">
 
-                    <h3>B.Tech – Computer Science and Engineering</h3>
+                        <span class="date">2022 – 2026</span>
 
+                        <h3>Bachelor of Technology</h3>
+
+                        <p class="company">
+                            Computer Science and Engineering
+                        </p>
+
+                        <p>
+                            Jayamukhi Institute of Technological Sciences
+                        </p>
+
+                        <div class="education-score">
+                            <strong>7.1/10</strong>
+                            <span>CGPA</span>
+                        </div>
+
+                    </article>
+
+                    <article class="card education-card">
+
+                        <span class="date">2020 – 2022</span>
+
+                        <h3>Intermediate – MPC</h3>
+
+                        <p class="company">
+                            Mathematics, Physics & Chemistry
+                        </p>
+
+                        <p>Trinity Junior College</p>
+
+                        <div class="education-score">
+                            <strong>83%</strong>
+                            <span>Percentage</span>
+                        </div>
+
+                    </article>
+
+                    <article class="card education-card">
+
+                        <span class="date">2019 – 2020</span>
+
+                        <h3>Secondary School Certificate</h3>
+
+                        <p class="company">SSC</p>
+
+                        <p>Zilla Parishad High School</p>
+
+                        <div class="education-score">
+                            <strong>100%</strong>
+                            <span>Academic Score</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- STRENGTHS AND INTERESTS -->
+
+                <div class="strengths-grid">
+
+                    <div class="card">
+
+                        <h3>Core Strengths</h3>
+
+                        <div class="tags">
+                            <span class="tag">Problem Solving</span>
+                            <span class="tag">Quick Learner</span>
+                            <span class="tag">Adaptability</span>
+                            <span class="tag">Teamwork</span>
+                            <span class="tag">Willingness to Learn</span>
+                            <span class="tag">Logical Thinking</span>
+                        </div>
+
+                    </div>
+
+                    <div class="card">
+
+                        <h3>Interests</h3>
+
+                        <div class="tags">
+                            <span class="tag">Learning New Technologies</span>
+                            <span class="tag">Solving Logical Puzzles</span>
+                            <span class="tag">Building Web Applications</span>
+                            <span class="tag">AI-Assisted Development</span>
+                            <span class="tag">Cloud Computing</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT ================= -->
+
+        <section class="section alternate-section" id="contact">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">06 / GET IN TOUCH</span>
+                    <h2>Let's Connect<span>.</span></h2>
                     <p>
-                        Jayamukhi Institute of
-                        Technological Sciences
+                        Open to entry-level opportunities, internships
+                        and professional collaborations.
                     </p>
-
-                    <div class="result">7.17 / 10</div>
-
-                    <p>CGPA</p>
-
                 </div>
 
-                <div class="card">
+                <div class="contact-grid">
 
-                    <span class="date">2020 – 2022</span>
+                    <div class="card contact-message">
 
-                    <h3>Intermediate – MPC</h3>
-
-                    <p>Trinity Junior College</p>
-
-                    <div class="result">83%</div>
-
-                    <p>Academic Result</p>
-
-                </div>
-
-                <div class="card">
-
-                    <span class="date">2019 – 2020</span>
-
-                    <h3>Secondary School – SSC</h3>
-
-                    <p>Zilla Parishad High School</p>
-
-                    <div class="result">100%</div>
-
-                    <p>Academic Result</p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- CERTIFICATIONS -->
-
-        <section id="certifications">
-
-            <span class="section-label">
-                06 / Achievements
-            </span>
-
-            <h2 class="section-title">Certifications</h2>
-
-            <div class="certificate-grid">
-
-                <div class="card certificate">
-
-                    <div class="certificate-icon">🏆</div>
-
-                    <div>
-                        <h3>SQL (Basic) Certified</h3>
-                        <p>HackerRank | 2026</p>
-                    </div>
-
-                </div>
-
-                <div class="card certificate">
-
-                    <div class="certificate-icon">🎓</div>
-
-                    <div>
-                        <h3>
-                            Python Full Stack Development Training
-                        </h3>
-
-                        <p>JSpiders Training Institute | 2026</p>
-                    </div>
-
-                </div>
-
-                <div class="card certificate">
-
-                    <div class="certificate-icon">📜</div>
-
-                    <div>
-                        <h3>Programming in Python with AI</h3>
-                        <p>Internshala Training | 2026</p>
-                    </div>
-
-                </div>
-
-                <div class="card certificate">
-
-                    <div class="certificate-icon">📜</div>
-
-                    <div>
-                        <h3>Advanced Excel with AI</h3>
-                        <p>Internshala Training | 2026</p>
-                    </div>
-
-                </div>
-
-                <div class="card certificate">
-
-                    <div class="certificate-icon">📜</div>
-
-                    <div>
-                        <h3>SQL with AI</h3>
-                        <p>Internshala Training | 2026</p>
-                    </div>
-
-                </div>
-
-                <div class="card certificate">
-
-                    <div class="certificate-icon">📜</div>
-
-                    <div>
+                        <div class="status">
+                            <span class="status-dot"></span>
+                            Open to Work
+                        </div>
 
                         <h3>
-                            Building Modern Web Applications
-                            with MERN Stack
+                            Looking for a motivated
+                            software engineering fresher?
                         </h3>
 
                         <p>
-                            EY GDS, AICTE &amp; Edunet Foundation | 2025
+                            I am eager to contribute my technical
+                            knowledge, problem-solving abilities
+                            and enthusiasm for learning to a
+                            professional team.
                         </p>
 
-                    </div>
+                        <p>
+                            If you have a suitable opportunity,
+                            feel free to reach out. I would be happy
+                            to discuss how I can contribute.
+                        </p>
 
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- STRENGTHS & INTERESTS -->
-
-        <section id="strengths">
-
-            <span class="section-label">
-                07 / Beyond Coding
-            </span>
-
-            <h2 class="section-title">
-                Strengths &amp; Interests
-            </h2>
-
-            <div class="projects-grid">
-
-                <div class="card">
-
-                    <h3>Core Strengths</h3>
-
-                    <div class="tags">
-                        <span class="tag">Problem Solving</span>
-                        <span class="tag">Quick Learner</span>
-                        <span class="tag">Adaptability</span>
-                        <span class="tag">Teamwork</span>
-                        <span class="tag">Willingness to Learn</span>
-                        <span class="tag">positive attitude</span>
-                        <span class="tag">logical Thinking</span>
+                        <a href="mailto:venkygollapelly4@gmail.com"
+                            class="btn btn-primary">
+                            Send Me an Email ↗
+                        </a>
 
                     </div>
 
-                </div>
+                    <div class="contact-details">
 
-                <div class="card">
+                        <a href="mailto:venkygollapelly4@gmail.com"
+                            class="card contact-item">
 
-                    <h3>Personal Interests</h3>
+                            <span class="contact-icon">@</span>
 
-                    <div class="tags">
+                            <div>
+                                <span>Email</span>
+                                <strong>
+                                    venkygollapelly4@gmail.com
+                                </strong>
+                            </div>
 
-                        <span class="tag">
-                            Exploring Emerging Technologies
-                        </span>
+                            <span class="contact-arrow">↗</span>
 
-                        <span class="tag">
-                            Solving Logical Puzzles
-                        </span>
+                        </a>
 
-                        <span class="tag">
-                            AI Enthusiast
-                        </span>
+                        <a href="https://github.com/Venkatesh-Techie"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="card contact-item">
 
-                        <span class="tag">
-                            AI-Assisted Web Development
-                        </span>
+                            <span class="contact-icon">GH</span>
 
-                        <span class="tag">
-                            Data Analytics &amp; Visualization
-                        </span>
+                            <div>
+                                <span>GitHub</span>
+                                <strong>Venkatesh-Techie</strong>
+                            </div>
+
+                            <span class="contact-arrow">↗</span>
+
+                        </a>
+
+                        <div class="card contact-item">
+
+                            <span class="contact-icon">IN</span>
+
+                            <div>
+                                <span>Location</span>
+                                <strong>Hyderabad, Telangana, India</strong>
+                            </div>
+
+                        </div>
+
+                        <a href="Venkatesh_Gollapelly_Software_Engineer.pdf"
+                            download
+                            class="card contact-item">
+
+                            <span class="contact-icon">CV</span>
+
+                            <div>
+                                <span>Resume</span>
+                                <strong>Download My Resume</strong>
+                            </div>
+
+                            <span class="contact-arrow">↓</span>
+
+                        </a>
 
                     </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- CONTACT -->
-
-        <section id="contact">
-
-            <div class="contact-box">
-
-                <span class="section-label">
-                    08 / Get In Touch
-                </span>
-
-                <h2>Let's Work Together.</h2>
-
-                <p>
-                    I am currently looking for entry-level
-                    opportunities in Software Engineering,
-                    Python Full Stack Development, Software Testing and Data Analytics.
-                    Feel free to connect with me regarding job
-                    opportunities, internships and collaborations.
-                </p>
-
-                <div class="buttons">
-
-                    <a href="mailto:venkygollapelly4@gmail.com"
-                        class="btn btn-primary">
-                        ✉ Send Email
-                    </a>
-
-                    <a href="https://github.com/Venkatesh-Techie"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="btn btn-outline">
-                        GitHub ↗
-                    </a>
-
-                    <a href="https://linkedin.com/in/venkatesh22-/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="btn btn-outline">
-                        LinkedIn ↗
-                    </a>
-
-                    <a href="Venkatesh_Gollapelly_Software_Engineer.pdf" download
-                        class="btn btn-outline">
-                        ↓ Download Resume
-                    </a>
-
-                </div>
-
-                <div class="contact-details">
-
-                    <a href="mailto:venkygollapelly4@gmail.com">
-                        venkygollapelly4@gmail.com
-                    </a>
-
-                    <a href="tel:+919391324073">
-                        +91 9391324073
-                    </a>
-
-                    <span>Hyderabad, India</span>
 
                 </div>
 
@@ -1283,115 +1421,52 @@
 
     </main>
 
-    <!-- FOOTER -->
 
-    <footer>
+    <!-- ================= FOOTER ================= -->
 
-        <p>
-            © <span id="year">2026</span>
-            Venkatesh Gollapelly. All Rights Reserved.
-        </p>
+    <footer class="footer">
 
-        <p>
-            Designed &amp; Developed with HTML, CSS and JavaScript.
-        </p>
+        <div class="container footer-content">
+
+            <div>
+
+                <a href="#home" class="logo">
+                    VG<span>.</span>
+                </a>
+
+                <p>Learn. Build. Improve.</p>
+
+            </div>
+
+            <p>
+                &copy; 2026 Venkatesh Gollapelly.
+                All rights reserved.
+            </p>
+
+            <a href="#home" class="back-top">
+                Back to Top ↑
+            </a>
+
+        </div>
 
     </footer>
 
-    <!-- JAVASCRIPT -->
+
+    <!-- ================= MOBILE MENU ================= -->
 
     <script>
 
-        // Mobile navigation
+        const menuToggle = document.getElementById("menu-toggle");
 
-        const menuBtn = document.getElementById("menuBtn");
-        const navLinks = document.getElementById("navLinks");
+        document.querySelectorAll(".nav-links a").forEach(link => {
 
-        function closeMenu() {
-            navLinks.classList.remove("active");
-            menuBtn.setAttribute("aria-expanded", "false");
-            menuBtn.textContent = "☰";
-        }
+            link.addEventListener("click", () => {
 
-        menuBtn.addEventListener("click", () => {
-
-            const isOpen = navLinks.classList.toggle("active");
-
-            menuBtn.setAttribute(
-                "aria-expanded",
-                String(isOpen)
-            );
-
-            menuBtn.textContent = isOpen ? "✕" : "☰";
-
-        });
-
-        document.querySelectorAll(".nav-links a")
-            .forEach(link => {
-                link.addEventListener("click", closeMenu);
-            });
-
-        // Close mobile menu using Escape key
-
-        document.addEventListener("keydown", event => {
-
-            if (event.key === "Escape") {
-                closeMenu();
-            }
-
-        });
-
-        // Close menu when switching to desktop
-
-        window.addEventListener("resize", () => {
-
-            if (window.innerWidth > 1000) {
-                closeMenu();
-            }
-
-        });
-
-        // Scroll reveal animation
-
-        const reducedMotion = window.matchMedia(
-            "(prefers-reduced-motion: reduce)"
-        ).matches;
-
-        if ("IntersectionObserver" in window && !reducedMotion) {
-
-            const observer = new IntersectionObserver(
-                entries => {
-
-                    entries.forEach(entry => {
-
-                        if (entry.isIntersecting) {
-
-                            entry.target.classList.add("visible");
-                            observer.unobserve(entry.target);
-
-                        }
-
-                    });
-
-                },
-                { threshold: 0.05 }
-            );
-
-            document.querySelectorAll(
-                "section:not(.hero), .stats"
-            ).forEach(element => {
-
-                element.classList.add("reveal");
-                observer.observe(element);
+                menuToggle.checked = false;
 
             });
 
-        }
-
-        // Automatically update footer year
-
-        document.getElementById("year").textContent =
-            new Date().getFullYear();
+        });
 
     </script>
 
